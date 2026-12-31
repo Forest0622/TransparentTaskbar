@@ -1,0 +1,20 @@
+# Build outputs
+build/
+*.exe
+*.dll
+*.obj
+*.o
+*.res
+*.exp
+*.lib
+*.pdb
+*.ilk
+
+# Installer outputs
+Output/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.vs/
